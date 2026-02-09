@@ -1,182 +1,196 @@
-diff --git a/index.html b/index.html
-new file mode 100644
-index 0000000000000000000000000000000000000000..825a90787c8b7eeb33fb78e5b656dee42b4d2a8a
---- /dev/null
-+++ b/index.html
-@@ -0,0 +1,176 @@
-+<!doctype html>
-+<html lang="ru">
-+  <head>
-+    <meta charset="utf-8" />
-+    <meta name="viewport" content="width=device-width, initial-scale=1" />
-+    <title>Рыбалка: Планируй, Лови, Делись</title>
-+    <link rel="stylesheet" href="styles.css" />
-+  </head>
-+  <body>
-+    <header class="hero">
-+      <nav class="nav">
-+        <div class="logo">🎣 Рыбалка</div>
-+        <ul class="nav-links">
-+          <li><a href="#spots">Места</a></li>
-+          <li><a href="#forecast">Прогноз</a></li>
-+          <li><a href="#tips">Советы</a></li>
-+        </ul>
-+        <button class="nav-btn">Начать план</button>
-+      </nav>
-+      <div class="hero-content">
-+        <div>
-+          <p class="tag">Приложение для рыболовов</p>
-+          <h1>Отмечай улов, выбирай лучшие места и не забывай про погоду.</h1>
-+          <p class="subtitle">
-+            Организуй рыбалку за минуту: список снастей, прогноз активности рыбы и карта любимых
-+            локаций — всё в одном приложении.
-+          </p>
-+          <div class="hero-actions">
-+            <button class="primary">Создать выезд</button>
-+            <button class="ghost">Посмотреть демо</button>
-+          </div>
-+          <div class="stats">
-+            <div>
-+              <strong>128</strong>
-+              <span>рыболовов онлайн</span>
-+            </div>
-+            <div>
-+              <strong>42</strong>
-+              <span>локации в избранном</span>
-+            </div>
-+            <div>
-+              <strong>9.1</strong>
-+              <span>средний улов недели</span>
-+            </div>
-+          </div>
-+        </div>
-+        <div class="hero-card">
-+          <h2>Сегодня на водоёмах</h2>
-+          <ul>
-+            <li>
-+              <span>🌤️ 21°C</span>
-+              <strong>Лёгкий ветер, идеально для спиннинга</strong>
-+            </li>
-+            <li>
-+              <span>🐟 Активность</span>
-+              <strong>Высокая после 18:30</strong>
-+            </li>
-+            <li>
-+              <span>🧰 Рекомендации</span>
-+              <strong>Воблеры 7–9 см, цвет «матовый окунь»</strong>
-+            </li>
-+          </ul>
-+          <button class="secondary">Добавить в план</button>
-+        </div>
-+      </div>
-+    </header>
-+
-+    <main>
-+      <section id="spots" class="section">
-+        <div class="section-title">
-+          <h2>Ловим там, где клюёт</h2>
-+          <p>Сохраняй локации, делись заметками и отмечай трофеи.</p>
-+        </div>
-+        <div class="grid">
-+          <article class="card">
-+            <h3>Озеро Берёзовое</h3>
-+            <p>Глубины до 4 м, активный карась утром.</p>
-+            <div class="card-meta">
-+              <span>🎯 6 заметок</span>
-+              <span>⭐ 4.8</span>
-+            </div>
-+          </article>
-+          <article class="card">
-+            <h3>Река Лазурная</h3>
-+            <p>Судак и щука на перекатах, лучше после заката.</p>
-+            <div class="card-meta">
-+              <span>🎯 12 заметок</span>
-+              <span>⭐ 4.6</span>
-+            </div>
-+          </article>
-+          <article class="card">
-+            <h3>Карьер «Синий»</h3>
-+            <p>Прозрачная вода, нужен флюрокарбон.</p>
-+            <div class="card-meta">
-+              <span>🎯 4 заметки</span>
-+              <span>⭐ 4.9</span>
-+            </div>
-+          </article>
-+        </div>
-+      </section>
-+
-+      <section id="forecast" class="section highlight">
-+        <div class="section-title">
-+          <h2>Прогноз клёва</h2>
-+          <p>Умный помощник подскажет время активности рыбы.</p>
-+        </div>
-+        <div class="forecast">
-+          <div class="forecast-item">
-+            <span>Утро</span>
-+            <strong>Средняя активность</strong>
-+            <small>05:30 – 09:00</small>
-+          </div>
-+          <div class="forecast-item active">
-+            <span>Вечер</span>
-+            <strong>Высокая активность</strong>
-+            <small>18:30 – 21:00</small>
-+          </div>
-+          <div class="forecast-item">
-+            <span>Ночь</span>
-+            <strong>Низкая активность</strong>
-+            <small>22:00 – 02:00</small>
-+          </div>
-+        </div>
-+      </section>
-+
-+      <section id="tips" class="section">
-+        <div class="section-title">
-+          <h2>Список снастей и советы</h2>
-+          <p>Сохраняй снасти и проверяй перед выездом.</p>
-+        </div>
-+        <div class="tips">
-+          <div class="tips-list">
-+            <label class="check">
-+              <input type="checkbox" checked />
-+              <span>Спиннинг 2.1 м + катушка 2500</span>
-+            </label>
-+            <label class="check">
-+              <input type="checkbox" checked />
-+              <span>Воблеры 7–9 см</span>
-+            </label>
-+            <label class="check">
-+              <input type="checkbox" />
-+              <span>Запасные поводки и флюр 0.28</span>
-+            </label>
-+            <label class="check">
-+              <input type="checkbox" />
-+              <span>Термос, перекус, дождевик</span>
-+            </label>
-+          </div>
-+          <div class="tips-card">
-+            <h3>Совет дня</h3>
-+            <p>
-+              При понижении давления используйте приманки с активной игрой и медленную проводку —
-+              рыба держится ближе ко дну.
-+            </p>
-+            <button class="secondary">Сохранить совет</button>
-+          </div>
-+        </div>
-+      </section>
-+    </main>
-+
-+    <footer class="footer">
-+      <div>
-+        <strong>🎣 Рыбалка</strong>
-+        <p>Приложение для планирования выездов и учёта уловов.</p>
-+      </div>
-+      <div class="footer-links">
-+        <a href="#">Политика</a>
-+        <a href="#">Поддержка</a>
-+        <a href="#">Сообщество</a>
-+      </div>
-+    </footer>
-+
-+    <script src="script.js"></script>
-+  </body>
-+</html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Рыбалка: Планируй, Лови, Делись</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <nav class="nav">
+          <div class="logo">
+            <span class="logo-mark">🎣</span>
+            <span>Рыбалка</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#spots">Места</a></li>
+            <li><a href="#forecast">Прогноз</a></li>
+            <li><a href="#tips">Советы</a></li>
+          </ul>
+          <button class="nav-btn">Начать план</button>
+        </nav>
+        <div class="hero-content">
+          <div class="hero-text">
+            <p class="tag">Приложение для рыболовов</p>
+            <h1>Дизайн рыбалки, который помогает планировать лучше.</h1>
+            <p class="subtitle">
+              Следи за уловом, погодой и снастями в одном месте. Подбирай локации, получай прогноз
+              активности и сохраняй заметки, чтобы каждая рыбалка была продуктивной.
+            </p>
+            <div class="hero-actions">
+              <button class="primary">Создать выезд</button>
+              <button class="ghost">Посмотреть демо</button>
+            </div>
+            <div class="stats">
+              <div class="stat-card">
+                <strong>128</strong>
+                <span>рыболовов онлайн</span>
+              </div>
+              <div class="stat-card">
+                <strong>42</strong>
+                <span>локации в избранном</span>
+              </div>
+              <div class="stat-card">
+                <strong>9.1</strong>
+                <span>средний улов недели</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="card-header">
+              <h2>Сегодня на водоёмах</h2>
+              <span class="pill">Обновлено 14:10</span>
+            </div>
+            <ul>
+              <li>
+                <span>🌤️ 21°C</span>
+                <strong>Лёгкий ветер, идеально для спиннинга</strong>
+              </li>
+              <li>
+                <span>🐟 Активность</span>
+                <strong>Высокая после 18:30</strong>
+              </li>
+              <li>
+                <span>🧰 Рекомендации</span>
+                <strong>Воблеры 7–9 см, цвет «матовый окунь»</strong>
+              </li>
+            </ul>
+            <button class="secondary">Добавить в план</button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="spots" class="section">
+          <div class="section-title">
+            <h2>Ловим там, где клюёт</h2>
+            <p>Сохраняй локации, делись заметками и отмечай трофеи.</p>
+          </div>
+          <div class="grid">
+            <article class="card">
+              <div>
+                <h3>Озеро Берёзовое</h3>
+                <p>Глубины до 4 м, активный карась утром.</p>
+              </div>
+              <div class="card-meta">
+                <span>🎯 6 заметок</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </article>
+            <article class="card">
+              <div>
+                <h3>Река Лазурная</h3>
+                <p>Судак и щука на перекатах, лучше после заката.</p>
+              </div>
+              <div class="card-meta">
+                <span>🎯 12 заметок</span>
+                <span>⭐ 4.6</span>
+              </div>
+            </article>
+            <article class="card">
+              <div>
+                <h3>Карьер «Синий»</h3>
+                <p>Прозрачная вода, нужен флюрокарбон.</p>
+              </div>
+              <div class="card-meta">
+                <span>🎯 4 заметки</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="forecast" class="section highlight">
+          <div class="section-title">
+            <h2>Прогноз клёва</h2>
+            <p>Умный помощник подскажет время активности рыбы.</p>
+          </div>
+          <div class="forecast">
+            <div class="forecast-item">
+              <span>Утро</span>
+              <strong>Средняя активность</strong>
+              <small>05:30 – 09:00</small>
+            </div>
+            <div class="forecast-item active">
+              <span>Вечер</span>
+              <strong>Высокая активность</strong>
+              <small>18:30 – 21:00</small>
+            </div>
+            <div class="forecast-item">
+              <span>Ночь</span>
+              <strong>Низкая активность</strong>
+              <small>22:00 – 02:00</small>
+            </div>
+          </div>
+        </section>
+
+        <section id="tips" class="section">
+          <div class="section-title">
+            <h2>Список снастей и советы</h2>
+            <p>Сохраняй снасти и проверяй перед выездом.</p>
+          </div>
+          <div class="tips">
+            <div class="tips-list">
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>Спиннинг 2.1 м + катушка 2500</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" checked />
+                <span>Воблеры 7–9 см</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" />
+                <span>Запасные поводки и флюр 0.28</span>
+              </label>
+              <label class="check">
+                <input type="checkbox" />
+                <span>Термос, перекус, дождевик</span>
+              </label>
+            </div>
+            <div class="tips-card">
+              <h3>Совет дня</h3>
+              <p>
+                При понижении давления используйте приманки с активной игрой и медленную проводку —
+                рыба держится ближе ко дну.
+              </p>
+              <button class="secondary">Сохранить совет</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>🎣 Рыбалка</strong>
+          <p>Приложение для планирования выездов и учёта уловов.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Политика</a>
+          <a href="#">Поддержка</a>
+          <a href="#">Сообщество</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
